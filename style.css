@@ -20,7 +20,7 @@
 }
 
 .logo{
-    background-image: url(amazon_logo.png);
+    background-image: url("/images/amazon_logo.png");
     background-size: cover;
     height: 50px;
     width: 100%;
@@ -98,7 +98,7 @@
     align-items: center;
 }
 .india-flag{
-    background-image: url("indiaflag.png");
+    background-image: url("images/indiaflag.png");
     width: 19px;
     height: 15px;
    background-size: cover;
@@ -169,7 +169,7 @@ font-size: 30px;
 }
 /*******************hero- section *********/
 .hero-section{
-    background-image: url(hero_image.jpg);
+    background-image: url("images/hero_image.jpg");
     height: 350px;
     background-size: cover;
     display: flex;
@@ -264,7 +264,7 @@ font-size: 30px;
         align-items: center;
     }
     .logo{
-        background-image: url(amazon_logo.png);
+        background-image: url("images/amazon_logo.png");
         background-size: cover;
         height: 50px;
         width:100px;
